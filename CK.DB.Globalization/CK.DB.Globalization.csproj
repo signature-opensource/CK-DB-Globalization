@@ -12,9 +12,9 @@
 
 
   <ItemGroup>
-    <PackageReference Include="CK.Globalization" Version="8.0.0-0.uc-linux.0.ci.10" />
-    <PackageReference Include="CK.SqlServer.Dapper" Version="18.0.0-0.uc-linux.0.ci.12" />
-    <PackageReference Include="CK.SqlServer.Setup.Model" Version="37.0.0-0.uc-linux.0.ci.125" />
+    <PackageReference Include="CK.Globalization" Version="8.0.0-0.uc-linux" />
+    <PackageReference Include="CK.SqlServer.Dapper" Version="18.0.0-0.uc-linux" />
+    <PackageReference Include="CK.SqlServer.Setup.Model" Version="37.0.0-0.uc-linux" />
   </ItemGroup>
 
   <ItemGroup>
