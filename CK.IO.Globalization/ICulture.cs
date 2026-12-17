@@ -2,7 +2,7 @@ using CK.Core;
 
 namespace CK.IO.Globalization;
 
-public interface ICulture : IPoco
+public partial interface ICulture : IPoco
 {
     int CultureId { get; set; }
     string Name { get; set; }

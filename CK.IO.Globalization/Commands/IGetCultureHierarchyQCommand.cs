@@ -2,7 +2,7 @@ using CK.Cris;
 
 namespace CK.IO.Globalization.Commands;
 
-public interface IGetCultureHierarchyQCommand : ICommand<List<ICulture>>
+public partial interface IGetCultureHierarchyQCommand : ICommand<List<ICulture>>
 {
     int CultureId { get; set; }
 }

@@ -2,6 +2,6 @@ using CK.Cris;
 
 namespace CK.IO.Globalization.Commands;
 
-public interface IGetAllCulturesQCommand : ICommand<List<ICulture>>
+public partial interface IGetAllCulturesQCommand : ICommand<List<ICulture>>
 {
 }
