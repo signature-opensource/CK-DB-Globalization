@@ -12,8 +12,8 @@
 
 
   <ItemGroup>
-    <PackageReference Include="CK.Globalization" Version="8.0.2-0.configurator" />
-    <PackageReference Include="CK.SqlServer.Dapper" Version="18.0.2-0.configurator" />
+    <PackageReference Include="CK.Globalization" Version="8.0.2-0.configurator.1" />
+    <PackageReference Include="CK.SqlServer.Dapper" Version="18.0.2-0.configurator.1" />
     <PackageReference Include="CK.SqlServer.Setup.Model" Version="37.0.2-0.configurator.1" />
   </ItemGroup>
 
